@@ -8,4 +8,5 @@ With Jamboard, you can:
 * Sketch a box, star, cat, or dragon. Image recognition technology converts your sketch into a polished image.
 * Share your jams with collaborators. Up to 50 people can work on a jam at once.
 
-
+### Related Topic
+[Adding or drawing](https://github.com/radhalit/Free-Sample-Pages/wiki/Writing-or-drawing-in-a-Jam)
