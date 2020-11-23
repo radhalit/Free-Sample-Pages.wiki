@@ -1,6 +1,6 @@
 You can write or draw in the frame using the stylus on the board, your finger on the app, or your cursor in a web browser.
 
-**Pre-requisites**
+# Pre-requisites
 Ensure that the Jamboard app is open
 
 # Steps
