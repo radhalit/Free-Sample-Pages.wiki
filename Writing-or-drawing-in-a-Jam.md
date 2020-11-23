@@ -1,0 +1,12 @@
+You can write or draw in the frame using the stylus on the board, your finger on the app, or your cursor in a web browser.
+**Pre-requisites**
+Ensure that the Jamboard app is open
+
+# Steps
+To start writing or drawing on the jamboard, perform the following:
+1. Create or open a jam.
+2. On the toolbar, tap Draw 
+3.(Optional) To change pens, tap a marker, highlighter, or brush tool.
+4.(Optional) To change colors, under the pens, tap a color.
+
+
