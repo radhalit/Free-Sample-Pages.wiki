@@ -9,4 +9,4 @@ With Jamboard, you can:
 * Share your jams with collaborators. Up to 50 people can work on a jam at once.
 
 ### Related Topic
-[Adding or drawing](https://github.com/radhalit/Free-Sample-Pages/wiki/Writing-or-drawing-in-a-Jam)
+[Writing or drawing](https://github.com/radhalit/Free-Sample-Pages/wiki/Writing-or-drawing-in-a-Jam)
